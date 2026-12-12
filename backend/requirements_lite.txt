@@ -1,0 +1,15 @@
+yfinance
+pandas
+praw
+textblob
+vaderSentiment
+scikit-learn
+fastapi
+uvicorn
+gunicorn
+python-dotenv
+google-generativeai
+requests
+scipy
+numpy
+pymongo
