@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --paper: #fbf9f4;
+  --ink: #141414;
+  --muted: #6b665c;
+  --rule: #d8d3c7;
+  --red: #b3261e;
+  --green: #2f6b4f;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Helvetica, Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+@layer base {
+  :focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+  input:focus-visible { outline: none; }
+}
